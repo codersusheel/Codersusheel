@@ -71,13 +71,13 @@
             class="bar-bg"/>
 
       <rect x="35" y="125"
-            width="237.6"
+            width="243.21"
             height="8"
             rx="4"
             class="bar"/>
 
       <text x="385" y="132"
-            class="percent">72.0%</text>
+            class="percent">73.7%</text>
     
       <text x="35" y="163"
             class="language">JavaScript</text>
@@ -89,13 +89,13 @@
             class="bar-bg"/>
 
       <rect x="35" y="173"
-            width="43.56"
+            width="41.58"
             height="8"
             rx="4"
             class="bar"/>
 
       <text x="385" y="180"
-            class="percent">13.2%</text>
+            class="percent">12.6%</text>
     
       <text x="35" y="211"
             class="language">CSS</text>
@@ -107,13 +107,13 @@
             class="bar-bg"/>
 
       <rect x="35" y="221"
-            width="41.91"
+            width="38.60999999999999"
             height="8"
             rx="4"
             class="bar"/>
 
       <text x="385" y="228"
-            class="percent">12.7%</text>
+            class="percent">11.7%</text>
     
       <text x="35" y="259"
             class="language">PHP</text>
@@ -125,13 +125,13 @@
             class="bar-bg"/>
 
       <rect x="35" y="269"
-            width="5.61"
+            width="5.28"
             height="8"
             rx="4"
             class="bar"/>
 
       <text x="385" y="276"
-            class="percent">1.7%</text>
+            class="percent">1.6%</text>
     
       <text x="35" y="307"
             class="language">TeX</text>
@@ -143,13 +143,13 @@
             class="bar-bg"/>
 
       <rect x="35" y="317"
-            width="0.99"
+            width="0.66"
             height="8"
             rx="4"
             class="bar"/>
 
       <text x="385" y="324"
-            class="percent">0.3%</text>
+            class="percent">0.2%</text>
     
       <text x="35" y="355"
             class="language">Hack</text>
