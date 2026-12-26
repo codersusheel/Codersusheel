@@ -17,24 +17,20 @@
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#f5f8ff">
 
-    <link rel="canonical" href="https://codersusheel.netlify.app/">
+    <link rel="canonical" href="https://codersusheel.github.io/">
 
     <!-- OPEN GRAPH -->
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Susheel Kumar Prajapati | Codersusheel">
-    <meta property="og:description"
-        content="Full Stack Software Engineer | Founder of Haproven Tech Community.">
-    <meta property="og:url" content="https://codersusheel.netlify.app/">
-    <meta property="og:image"
-        content="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp">
+    <meta property="og:description" content="Full Stack Software Engineer | Founder of Haproven Tech Community.">
+    <meta property="og:url" content="https://codersusheel.github.io/">
+    <meta property="og:image" content="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp">
 
     <!-- TWITTER -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Susheel Kumar Prajapati | Codersusheel">
-    <meta name="twitter:description"
-        content="Building practical web applications, APIs and technology projects.">
-    <meta name="twitter:image"
-        content="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp">
+    <meta name="twitter:description" content="Building practical web applications, APIs and technology projects.">
+    <meta name="twitter:image" content="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp">
 
     <!-- PERFORMANCE -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,8 +39,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- PERSON SCHEMA -->
     <script type="application/ld+json">
@@ -58,6 +53,7 @@
         "jobTitle": "Full Stack Software Engineer",
         "description": "Full Stack Software Engineer and Founder of Haproven Tech Community.",
         "sameAs": [
+            "https://haproid.netlify.app",
             "https://github.com/codersusheel",
             "https://www.linkedin.com/in/codersusheel/",
             "https://www.instagram.com/codersusheel/"
@@ -65,7 +61,12 @@
     }
     </script>
 
-    <!-- <style>
+
+    <style>
+        /* =========================================
+   CODERSUSHEEL - COMPLETE HERO CSS
+   Premium Blue | Responsive | 100VH
+========================================= */
 
         /* ================= RESET ================= */
 
@@ -112,12 +113,17 @@
         .hero {
             position: relative;
             width: 100%;
-            min-height: 100svh;
+            height: 100vh;
+            height: 100svh;
+            min-height: 0;
+
             display: grid;
             grid-template-columns: 1.08fr .92fr;
-            align-items: center;
+            align-items: stretch;
+
             overflow: hidden;
             isolation: isolate;
+
             background:
                 radial-gradient(ellipse at 65% 50%,
                     rgba(75, 145, 255, .12),
@@ -140,6 +146,7 @@
             top: -260px;
             background: rgba(37, 99, 235, .06);
             z-index: -1;
+            pointer-events: none;
         }
 
         .hero::after {
@@ -152,16 +159,25 @@
             bottom: -350px;
             background: rgba(37, 99, 235, .06);
             z-index: -1;
+            pointer-events: none;
         }
 
-        /* ================= CONTENT ================= */
+        /* ================= LEFT CONTENT ================= */
 
         .hero-content {
             width: 100%;
+            height: 100%;
             max-width: 850px;
-            padding: 55px 30px 55px clamp(25px, 7vw, 110px);
+
+            padding:
+                25px 25px 25px clamp(25px, 7vw, 110px);
+
             position: relative;
             z-index: 3;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
         /* ================= BRAND ================= */
@@ -170,18 +186,22 @@
             display: flex;
             align-items: center;
             gap: 14px;
-            margin-bottom: clamp(50px, 8vh, 85px);
+            margin-bottom: clamp(25px, 5vh, 65px);
         }
 
         .brand-icon {
             width: 43px;
             height: 43px;
+            flex-shrink: 0;
+
             display: grid;
             place-items: center;
+
             color: white;
             background: linear-gradient(135deg, #087bff, #063fc4);
             border-radius: 13px;
             font-size: 21px;
+
             box-shadow: 0 7px 20px rgba(8, 102, 245, .25);
         }
 
@@ -190,6 +210,7 @@
             font-weight: 800;
             letter-spacing: -1px;
             color: var(--navy);
+            white-space: nowrap;
         }
 
         .brand-divider {
@@ -204,14 +225,16 @@
             font-size: 12px;
             font-weight: 700;
             letter-spacing: 1.5px;
+            white-space: nowrap;
         }
 
-        /* ================= HEADING ================= */
+        /* ================= GREETING ================= */
 
         .greeting {
             display: flex;
             align-items: center;
             gap: 15px;
+
             color: var(--navy);
             font-size: clamp(17px, 2vw, 23px);
             font-weight: 600;
@@ -226,15 +249,18 @@
             background: var(--blue);
         }
 
+        /* ================= NAME ================= */
+
         .hero h1 {
             font-size: clamp(43px, 6.2vw, 88px);
             line-height: .99;
             font-weight: 900;
             letter-spacing: -4px;
             color: #091a40;
+            overflow-wrap: anywhere;
         }
 
-        .hero h1 span {
+        .hero h1>span {
             display: block;
             color: var(--blue);
         }
@@ -255,6 +281,10 @@
             display: inline-flex;
             align-items: center;
             gap: 13px;
+
+            width: fit-content;
+            max-width: 100%;
+
             padding: 12px 22px;
             margin-top: 27px;
 
@@ -272,6 +302,7 @@
         .role i {
             color: var(--blue);
             font-size: 23px;
+            flex-shrink: 0;
         }
 
         /* ================= DESCRIPTION ================= */
@@ -279,6 +310,7 @@
         .description {
             max-width: 600px;
             margin-top: 25px;
+
             color: #435273;
             font-size: clamp(14px, 1.35vw, 17px);
             font-weight: 500;
@@ -290,8 +322,11 @@
         .founder {
             display: flex;
             align-items: center;
+            flex-wrap: wrap;
             gap: 11px;
+
             margin-top: 21px;
+
             font-size: clamp(14px, 1.4vw, 18px);
             font-weight: 700;
             color: #102047;
@@ -318,14 +353,17 @@
         .btn {
             min-height: 55px;
             padding: 0 25px;
+
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 12px;
 
             border-radius: 50px;
+
             font-size: 15px;
             font-weight: 700;
+            white-space: nowrap;
 
             transition: .3s ease;
         }
@@ -378,6 +416,8 @@
         .share-button {
             width: 48px;
             height: 48px;
+            flex-shrink: 0;
+
             display: grid;
             place-items: center;
 
@@ -388,6 +428,7 @@
 
             font-size: 19px;
             cursor: pointer;
+
             transition: .25s ease;
             box-shadow: 0 5px 15px rgba(25, 60, 120, .07);
         }
@@ -403,63 +444,90 @@
         .social-caption {
             padding-left: 22px;
             border-left: 1px solid #b8c8e4;
+
             color: #7183ad;
             font-size: 12px;
             font-weight: 800;
             letter-spacing: 2px;
+            white-space: nowrap;
         }
 
-        /* ================= VISUAL SIDE ================= */
+        /* ================= RIGHT VISUAL ================= */
 
         .hero-visual {
             position: relative;
-            min-height: 100svh;
+            width: 100%;
+            height: 100%;
+            min-height: 0;
+
             display: flex;
-            align-items: center;
+            align-items: flex-end;
             justify-content: center;
+
             /* background:
-                linear-gradient(140deg,
-                    #086cf6 0%,
-                    #0644c6 55%,
-                    #061d65 100%);
-            overflow: hidden; */
+        linear-gradient(
+            140deg,
+            #086cf6 0%,
+            #0644c6 55%,
+            #061d65 100%
+        );
+
+    overflow: hidden; */
             isolation: isolate;
         }
 
-        /* Background dots */
+        /* ================= DOT BACKGROUND ================= */
 
         .hero-visual::before {
             content: "";
             position: absolute;
             inset: 0;
+
             opacity: .25;
-            background-image: radial-gradient(#b5d9ff 1.3px, transparent 1.3px);
+
+            /* background-image:
+        radial-gradient(
+            #3b5067 1.3px,
+            transparent 1.3px
+        ); */
+
             background-size: 22px 22px;
-            mask-image: linear-gradient(to bottom, black, transparent 75%);
+
+            mask-image:
+                linear-gradient(to bottom,
+                    black,
+                    transparent 75%);
+
             z-index: -1;
         }
 
-        /* Background glow */
+        /* ================= GLOW ================= */
 
         .visual-glow {
             position: absolute;
             width: 440px;
             height: 440px;
             border-radius: 50%;
+
             background: #00baff;
             filter: blur(110px);
             opacity: .3;
         }
 
+        /* ================= CIRCLE ================= */
+
         .visual-circle {
             position: absolute;
             width: min(80%, 450px);
             aspect-ratio: 1;
+
             border: 2px solid rgba(117, 221, 255, .7);
             border-radius: 50%;
+
             box-shadow:
                 0 0 25px rgba(0, 191, 255, .5),
                 inset 0 0 30px rgba(0, 191, 255, .15);
+
             animation: pulse 4s ease-in-out infinite;
         }
 
@@ -468,45 +536,65 @@
         .portrait {
             position: relative;
             z-index: 2;
-            width: min(90%, 490px);
-            height: min(82svh, 700px);
+
+            width: min(90%, 520px);
+            height: 100%;
+            max-height: 100%;
+
             display: flex;
             align-items: flex-end;
             justify-content: center;
         }
 
         .portrait img {
-            width: 100%;
+            display: block;
+
+            width: 120%;
             height: 100%;
+
             object-fit: contain;
             object-position: center bottom;
-            filter: drop-shadow(0 15px 35px rgba(0, 0, 0, .25));
-            animation: portraitFloat 5s ease-in-out infinite;
+
+            filter:
+                drop-shadow(0 15px 35px rgba(0, 0, 0, 0.612));
+
+            /* animation: portraitFloat 5s ease-in-out infinite; */
         }
 
-        /* ================= TECH FLOATING ICONS ================= */
+        /* ================= FLOATING ICONS ================= */
 
         .tech-icon {
             position: absolute;
             z-index: 4;
+
             width: 66px;
             height: 66px;
+
             display: grid;
             place-items: center;
+
             border: 1px solid rgba(255, 255, 255, .35);
             border-radius: 17px;
+
             background: rgba(255, 255, 255, .13);
             backdrop-filter: blur(12px);
+
             color: white;
             font-size: 30px;
+
             box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+
             animation: float 4s ease-in-out infinite;
+            background: #00000081;
+
         }
 
         .tech-one {
             top: 16%;
             left: 9%;
             color: #75e4ff;
+            background: #00000081;
+
         }
 
         .tech-two {
@@ -514,6 +602,8 @@
             right: 10%;
             color: #ffe16c;
             animation-delay: .8s;
+            background: #00000081;
+
         }
 
         .tech-three {
@@ -527,20 +617,26 @@
             right: 5%;
             color: #8bff9a;
             animation-delay: .5s;
+            background: #00000081;
+
+
         }
 
         /* ================= SIGNATURE ================= */
 
         .signature {
             position: absolute;
-            z-index: 5;
+            z-index: 1000;
             right: 7%;
-            bottom: 9%;
+            bottom: 4%;
+
             color: rgba(255, 255, 255, .92);
-            font-size: clamp(15px, 2vw, 24px);
+
+            font-size: clamp(14px, 1.9vw, 22px);
             font-weight: 600;
             font-style: italic;
             letter-spacing: 1px;
+
             transform: rotate(-7deg);
             text-shadow: 0 3px 15px rgba(0, 0, 0, .2);
         }
@@ -548,7 +644,9 @@
         /* ================= ANIMATIONS ================= */
 
         @keyframes float {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: translateY(0);
             }
 
@@ -558,7 +656,9 @@
         }
 
         @keyframes portraitFloat {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: translateY(0);
             }
 
@@ -568,7 +668,9 @@
         }
 
         @keyframes pulse {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: scale(1);
                 opacity: .7;
             }
@@ -579,12 +681,59 @@
             }
         }
 
-        /* ================= TABLET ================= */
+        /* =========================================
+   DESKTOP HEIGHT CONTROL
+========================================= */
 
-        @media (max-width: 1050px) {
+        @media (min-width: 721px) {
+
+            html,
+            body {
+                width: 100%;
+                height: 100%;
+                min-height: 0;
+                overflow: hidden;
+            }
 
             .hero {
-                grid-template-columns: 1fr .85fr;
+                width: 100%;
+                height: 100vh;
+                height: 100svh;
+                min-height: 0;
+                overflow: hidden;
+            }
+
+            .hero-content {
+                height: 100%;
+                min-height: 0;
+                justify-content: center;
+            }
+
+            .hero-visual {
+                height: 100%;
+                min-height: 0;
+                align-items: flex-end;
+            }
+
+            .portrait {
+                height: 100%;
+                max-height: 100%;
+                align-items: flex-end;
+            }
+
+            .portrait img {
+                height: 100%;
+                object-fit: contain;
+                object-position: center bottom;
+            }
+        }
+
+        /* ================= TABLET ================= */
+
+        @media (max-width: 1050px) and (min-width: 721px) {
+
+            .hero {
+                grid-template-columns: 1.05fr .95fr;
             }
 
             .hero-content {
@@ -593,11 +742,12 @@
             }
 
             .hero h1 {
+                font-size: clamp(40px, 5.5vw, 65px);
                 letter-spacing: -2.5px;
             }
 
             .brand {
-                margin-bottom: 55px;
+                margin-bottom: 35px;
             }
 
             .brand-tagline {
@@ -617,23 +767,139 @@
             .social-caption {
                 display: none;
             }
+
+            .description {
+                font-size: 14px;
+                line-height: 1.65;
+            }
+
+            .actions {
+                gap: 10px;
+            }
+
+            .btn {
+                padding: 0 17px;
+                font-size: 13px;
+            }
+        }
+
+        /* ================= SMALL LAPTOP ================= */
+
+        @media (min-width: 721px) and (max-height: 750px) {
+
+            .hero-content {
+                padding-top: 12px;
+                padding-bottom: 12px;
+            }
+
+            .brand {
+                margin-bottom: 18px;
+            }
+
+            .brand-icon {
+                width: 36px;
+                height: 36px;
+            }
+
+            .greeting {
+                margin-bottom: 10px;
+                font-size: 17px;
+            }
+
+            .hero h1 {
+                font-size: clamp(36px, 4.5vw, 62px);
+                letter-spacing: -2px;
+            }
+
+            .role {
+                margin-top: 14px;
+                padding: 8px 15px;
+                font-size: 15px;
+            }
+
+            .role i {
+                font-size: 18px;
+            }
+
+            .description {
+                margin-top: 11px;
+                line-height: 1.55;
+                font-size: 12px;
+            }
+
+            .founder {
+                margin-top: 8px;
+                font-size: 13px;
+            }
+
+            .actions {
+                margin-top: 14px;
+            }
+
+            .btn {
+                min-height: 42px;
+                padding: 0 16px;
+                font-size: 12px;
+            }
+
+            .social-area {
+                margin-top: 13px;
+            }
+
+            .social a,
+            .share-button {
+                width: 37px;
+                height: 37px;
+                font-size: 16px;
+            }
+
+            .social {
+                gap: 8px;
+            }
+
+            .tech-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 20px;
+            }
         }
 
         /* ================= MOBILE ================= */
 
         @media (max-width: 720px) {
 
+            html,
+            body {
+                width: 100%;
+                height: auto;
+                min-height: 100%;
+                overflow-x: hidden;
+                overflow-y: auto;
+            }
+
             .hero {
                 display: flex;
                 flex-direction: column;
-                min-height: auto;
+
+                width: 100%;
+                height: auto;
+                min-height: 100svh;
+
+                overflow: hidden;
                 background: #f5f8ff;
             }
 
             .hero-content {
+                width: 100%;
+                height: auto;
                 max-width: 600px;
+
                 padding: 35px 23px 30px;
+
+                margin: auto;
+
                 text-align: center;
+
                 display: flex;
                 flex-direction: column;
                 align-items: center;
@@ -682,7 +948,6 @@
             .founder {
                 justify-content: center;
                 font-size: 14px;
-                flex-wrap: wrap;
             }
 
             .actions {
@@ -703,16 +968,29 @@
                 margin-top: 29px;
             }
 
+            .social-caption {
+                display: none;
+            }
+
             .hero-visual {
                 width: 100%;
-                min-height: 480px;
                 height: 70vw;
+                min-height: 480px;
                 max-height: 610px;
+
+                align-items: flex-end;
+                justify-content: center;
             }
 
             .portrait {
                 width: min(85%, 420px);
                 height: 95%;
+                align-items: flex-end;
+            }
+
+            .portrait img {
+                height: 120%;
+                object-position: center bottom;
             }
 
             .visual-circle {
@@ -786,6 +1064,7 @@
             }
 
             .hero-visual {
+                height: 100vw;
                 min-height: 390px;
             }
 
@@ -805,6 +1084,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             *,
             *::before,
             *::after {
@@ -814,1113 +1094,67 @@
             }
         }
 
-    </style> -->
 
 
 
-<style>
 
-/* =========================================
-   CODERSUSHEEL - COMPLETE HERO CSS
-   Premium Blue | Responsive | 100VH
-========================================= */
-
-/* ================= RESET ================= */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-:root {
-    --blue: #0866f5;
-    --blue-dark: #0348c7;
-    --navy: #071b49;
-    --text: #101b36;
-    --muted: #64718d;
-    --purple: #a020d9;
-    --white: #ffffff;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    width: 100%;
-    min-height: 100vh;
-    font-family: 'Inter', sans-serif;
-    background: #f5f8ff;
-    color: var(--text);
-    overflow-x: hidden;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-button {
-    font: inherit;
-}
-
-/* ================= HERO ================= */
-
-.hero {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    height: 100svh;
-    min-height: 0;
-
-    display: grid;
-    grid-template-columns: 1.08fr .92fr;
-    align-items: stretch;
-
-    overflow: hidden;
-    isolation: isolate;
-
-    background:
-        radial-gradient(
-            ellipse at 65% 50%,
-            rgba(75, 145, 255, .12),
-            transparent 48%
-        ),
-        linear-gradient(
-            115deg,
-            #ffffff 0%,
-            #f1f6ff 53%,
-            #e3edff 100%
-        );
-}
-
-/* ================= BACKGROUND ================= */
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 680px;
-    height: 680px;
-    border-radius: 50%;
-    right: -250px;
-    top: -260px;
-    background: rgba(37, 99, 235, .06);
-    z-index: -1;
-    pointer-events: none;
-}
-
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 500px;
-    height: 500px;
-    border-radius: 50%;
-    left: -350px;
-    bottom: -350px;
-    background: rgba(37, 99, 235, .06);
-    z-index: -1;
-    pointer-events: none;
-}
-
-/* ================= LEFT CONTENT ================= */
-
-.hero-content {
-    width: 100%;
-    height: 100%;
-    max-width: 850px;
-
-    padding:
-        25px
-        25px
-        25px
-        clamp(25px, 7vw, 110px);
-
-    position: relative;
-    z-index: 3;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-/* ================= BRAND ================= */
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: clamp(25px, 5vh, 65px);
-}
-
-.brand-icon {
-    width: 43px;
-    height: 43px;
-    flex-shrink: 0;
-
-    display: grid;
-    place-items: center;
-
-    color: white;
-    background: linear-gradient(135deg, #087bff, #063fc4);
-    border-radius: 13px;
-    font-size: 21px;
-
-    box-shadow: 0 7px 20px rgba(8, 102, 245, .25);
-}
-
-.brand-name {
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -1px;
-    color: var(--navy);
-    white-space: nowrap;
-}
-
-.brand-divider {
-    width: 1px;
-    height: 34px;
-    background: #bdcbe4;
-    margin: 0 9px;
-}
-
-.brand-tagline {
-    color: #7180a2;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    white-space: nowrap;
-}
-
-/* ================= GREETING ================= */
-
-.greeting {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-
-    color: var(--navy);
-    font-size: clamp(17px, 2vw, 23px);
-    font-weight: 600;
-    margin-bottom: 18px;
-}
-
-.greeting::after {
-    content: "";
-    width: 75px;
-    height: 3px;
-    border-radius: 5px;
-    background: var(--blue);
-}
-
-/* ================= NAME ================= */
-
-.hero h1 {
-    font-size: clamp(43px, 6.2vw, 88px);
-    line-height: .99;
-    font-weight: 900;
-    letter-spacing: -4px;
-    color: #091a40;
-    overflow-wrap: anywhere;
-}
-
-.hero h1 > span {
-    display: block;
-    color: var(--blue);
-}
-
-.verified {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: .37em;
-    vertical-align: middle;
-    margin-left: 5px;
-    color: var(--blue);
-}
-
-/* ================= ROLE ================= */
-
-.role {
-    display: inline-flex;
-    align-items: center;
-    gap: 13px;
-
-    width: fit-content;
-    max-width: 100%;
-
-    padding: 12px 22px;
-    margin-top: 27px;
-
-    color: #102c66;
-    background: linear-gradient(110deg, #dce8ff, #e9f0ff);
-    border: 1px solid #c9dcff;
-    border-radius: 50px;
-
-    font-size: clamp(14px, 1.8vw, 22px);
-    font-weight: 750;
-
-    box-shadow: 0 7px 20px rgba(37, 99, 235, .08);
-}
-
-.role i {
-    color: var(--blue);
-    font-size: 23px;
-    flex-shrink: 0;
-}
-
-/* ================= DESCRIPTION ================= */
-
-.description {
-    max-width: 600px;
-    margin-top: 25px;
-
-    color: #435273;
-    font-size: clamp(14px, 1.35vw, 17px);
-    font-weight: 500;
-    line-height: 1.85;
-}
-
-/* ================= FOUNDER ================= */
-
-.founder {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 11px;
-
-    margin-top: 21px;
-
-    font-size: clamp(14px, 1.4vw, 18px);
-    font-weight: 700;
-    color: #102047;
-}
-
-.founder i {
-    color: var(--purple);
-    font-size: 22px;
-}
-
-.founder span {
-    color: var(--purple);
-}
-
-/* ================= BUTTONS ================= */
-
-.actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 37px;
-}
-
-.btn {
-    min-height: 55px;
-    padding: 0 25px;
-
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-
-    border-radius: 50px;
-
-    font-size: 15px;
-    font-weight: 700;
-    white-space: nowrap;
-
-    transition: .3s ease;
-}
-
-.btn-primary {
-    color: white;
-    background: linear-gradient(120deg, #0875ff, #0648d8);
-    box-shadow: 0 9px 25px rgba(8, 102, 245, .23);
-}
-
-.btn-primary:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 13px 30px rgba(8, 102, 245, .32);
-}
-
-.btn-outline {
-    color: var(--navy);
-    border: 1.5px solid #8296c5;
-    background: rgba(255, 255, 255, .65);
-}
-
-.btn-outline:hover {
-    background: white;
-    border-color: var(--blue);
-    color: var(--blue);
-    transform: translateY(-4px);
-}
-
-.btn i {
-    font-size: 18px;
-}
-
-/* ================= SOCIAL ================= */
-
-.social-area {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.social {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.social a,
-.share-button {
-    width: 48px;
-    height: 48px;
-    flex-shrink: 0;
-
-    display: grid;
-    place-items: center;
-
-    color: #172d5a;
-    background: rgba(255, 255, 255, .9);
-    border: 1px solid #e1e9f8;
-    border-radius: 50%;
-
-    font-size: 19px;
-    cursor: pointer;
-
-    transition: .25s ease;
-    box-shadow: 0 5px 15px rgba(25, 60, 120, .07);
-}
-
-.social a:hover,
-.share-button:hover {
-    color: white;
-    background: var(--blue);
-    border-color: var(--blue);
-    transform: translateY(-5px);
-}
-
-.social-caption {
-    padding-left: 22px;
-    border-left: 1px solid #b8c8e4;
-
-    color: #7183ad;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    white-space: nowrap;
-}
-
-/* ================= RIGHT VISUAL ================= */
-
-.hero-visual {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    min-height: 0;
-
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-
-    /* background:
-        linear-gradient(
-            140deg,
-            #086cf6 0%,
-            #0644c6 55%,
-            #061d65 100%
-        );
-
-    overflow: hidden; */
-    isolation: isolate;
-}
-
-/* ================= DOT BACKGROUND ================= */
-
-.hero-visual::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    opacity: .25;
-
-    /* background-image:
-        radial-gradient(
-            #3b5067 1.3px,
-            transparent 1.3px
-        ); */
-
-    background-size: 22px 22px;
-
-    mask-image:
-        linear-gradient(
-            to bottom,
-            black,
-            transparent 75%
-        );
-
-    z-index: -1;
-}
-
-/* ================= GLOW ================= */
-
-.visual-glow {
-    position: absolute;
-    width: 440px;
-    height: 440px;
-    border-radius: 50%;
-
-    background: #00baff;
-    filter: blur(110px);
-    opacity: .3;
-}
-
-/* ================= CIRCLE ================= */
-
-.visual-circle {
-    position: absolute;
-    width: min(80%, 450px);
-    aspect-ratio: 1;
-
-    border: 2px solid rgba(117, 221, 255, .7);
-    border-radius: 50%;
-
-    box-shadow:
-        0 0 25px rgba(0, 191, 255, .5),
-        inset 0 0 30px rgba(0, 191, 255, .15);
-
-    animation: pulse 4s ease-in-out infinite;
-}
-
-/* ================= PROFILE IMAGE ================= */
-
-.portrait {
-    position: relative;
-    z-index: 2;
-
-    width: min(90%, 520px);
-    height: 100%;
-    max-height: 100%;
-
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-}
-
-.portrait img {
-    display: block;
-
-    width: 120%;
-    height: 100%;
-
-    object-fit: contain;
-    object-position: center bottom;
-
-    filter:
-        drop-shadow(
-            0 15px 35px rgba(0, 0, 0, 0.612)
-        );
-
-    /* animation: portraitFloat 5s ease-in-out infinite; */
-}
-
-/* ================= FLOATING ICONS ================= */
-
-.tech-icon {
-    position: absolute;
-    z-index: 4;
-
-    width: 66px;
-    height: 66px;
-
-    display: grid;
-    place-items: center;
-
-    border: 1px solid rgba(255, 255, 255, .35);
-    border-radius: 17px;
-
-    background: rgba(255, 255, 255, .13);
-    backdrop-filter: blur(12px);
-
-    color: white;
-    font-size: 30px;
-
-    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
-
-    animation: float 4s ease-in-out infinite;
-    background: #00000081;
-
-}
-
-.tech-one {
-    top: 16%;
-    left: 9%;
-    color: #75e4ff;
-    background: #00000081;
-
-}
-
-.tech-two {
-    top: 17%;
-    right: 10%;
-    color: #ffe16c;
-    animation-delay: .8s;
-    background: #00000081;
-
-}
-
-.tech-three {
-    top: 42%;
-    left: 5%;
-    animation-delay: 1.4s;
-}
-
-.tech-four {
-    top: 43%;
-    right: 5%;
-    color: #8bff9a;
-    animation-delay: .5s;
-    background: #00000081;
-
-
-}
-
-/* ================= SIGNATURE ================= */
-
-.signature {
-    position: absolute;
-    z-index: 1000;
-    right: 7%;
-    bottom: 4%;
-
-    color: rgba(255, 255, 255, .92);
-
-    font-size: clamp(14px, 1.9vw, 22px);
-    font-weight: 600;
-    font-style: italic;
-    letter-spacing: 1px;
-
-    transform: rotate(-7deg);
-    text-shadow: 0 3px 15px rgba(0, 0, 0, .2);
-}
-
-/* ================= ANIMATIONS ================= */
-
-@keyframes float {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-13px);
-    }
-}
-
-@keyframes portraitFloat {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-7px);
-    }
-}
-
-@keyframes pulse {
-    0%, 100% {
-        transform: scale(1);
-        opacity: .7;
-    }
-
-    50% {
-        transform: scale(1.05);
-        opacity: 1;
-    }
-}
-
-/* =========================================
-   DESKTOP HEIGHT CONTROL
-========================================= */
-
-@media (min-width: 721px) {
-
-    html,
-    body {
-        width: 100%;
-        height: 100%;
-        min-height: 0;
-        overflow: hidden;
-    }
-
-    .hero {
-        width: 100%;
-        height: 100vh;
-        height: 100svh;
-        min-height: 0;
-        overflow: hidden;
-    }
-
-    .hero-content {
-        height: 100%;
-        min-height: 0;
-        justify-content: center;
-    }
-
-    .hero-visual {
-        height: 100%;
-        min-height: 0;
-        align-items: flex-end;
-    }
-
-    .portrait {
-        height: 100%;
-        max-height: 100%;
-        align-items: flex-end;
-    }
-
-    .portrait img {
-        height: 100%;
-        object-fit: contain;
-        object-position: center bottom;
-    }
-}
-
-/* ================= TABLET ================= */
-
-@media (max-width: 1050px) and (min-width: 721px) {
-
-    .hero {
-        grid-template-columns: 1.05fr .95fr;
-    }
-
-    .hero-content {
-        padding-left: 35px;
-        padding-right: 15px;
-    }
-
-    .hero h1 {
-        font-size: clamp(40px, 5.5vw, 65px);
-        letter-spacing: -2.5px;
-    }
-
-    .brand {
-        margin-bottom: 35px;
-    }
-
-    .brand-tagline {
-        display: none;
-    }
-
-    .portrait {
-        width: 100%;
-    }
-
-    .tech-icon {
-        width: 53px;
-        height: 53px;
-        font-size: 24px;
-    }
-
-    .social-caption {
-        display: none;
-    }
-
-    .description {
-        font-size: 14px;
-        line-height: 1.65;
-    }
-
-    .actions {
-        gap: 10px;
-    }
-
-    .btn {
-        padding: 0 17px;
-        font-size: 13px;
-    }
-}
-
-/* ================= SMALL LAPTOP ================= */
-
-@media (min-width: 721px) and (max-height: 750px) {
-
-    .hero-content {
-        padding-top: 12px;
-        padding-bottom: 12px;
-    }
-
-    .brand {
-        margin-bottom: 18px;
-    }
-
-    .brand-icon {
-        width: 36px;
-        height: 36px;
-    }
-
-    .greeting {
-        margin-bottom: 10px;
-        font-size: 17px;
-    }
-
-    .hero h1 {
-        font-size: clamp(36px, 4.5vw, 62px);
-        letter-spacing: -2px;
-    }
-
-    .role {
-        margin-top: 14px;
-        padding: 8px 15px;
-        font-size: 15px;
-    }
-
-    .role i {
-        font-size: 18px;
-    }
-
-    .description {
-        margin-top: 11px;
-        line-height: 1.55;
-        font-size: 12px;
-    }
-
-    .founder {
-        margin-top: 8px;
-        font-size: 13px;
-    }
-
-    .actions {
-        margin-top: 14px;
-    }
-
-    .btn {
-        min-height: 42px;
-        padding: 0 16px;
-        font-size: 12px;
-    }
-
-    .social-area {
-        margin-top: 13px;
-    }
-
-    .social a,
-    .share-button {
-        width: 37px;
-        height: 37px;
-        font-size: 16px;
-    }
-
-    .social {
-        gap: 8px;
-    }
-
-    .tech-icon {
-        width: 45px;
-        height: 45px;
-        font-size: 20px;
-    }
-}
-
-/* ================= MOBILE ================= */
-
-@media (max-width: 720px) {
-
-    html,
-    body {
-        width: 100%;
-        height: auto;
-        min-height: 100%;
-        overflow-x: hidden;
-        overflow-y: auto;
-    }
-
-    .hero {
-        display: flex;
-        flex-direction: column;
-
-        width: 100%;
-        height: auto;
-        min-height: 100svh;
-
-        overflow: hidden;
-        background: #f5f8ff;
-    }
-
-    .hero-content {
-        width: 100%;
-        height: auto;
-        max-width: 600px;
-
-        padding: 35px 23px 30px;
-
-        margin: auto;
-
-        text-align: center;
-
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .brand {
-        margin-bottom: 43px;
-        justify-content: center;
-    }
-
-    .brand-tagline {
-        display: block;
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-
-    .greeting {
-        justify-content: center;
-    }
-
-    .greeting::after {
-        width: 40px;
-    }
-
-    .hero h1 {
-        font-size: clamp(43px, 10vw, 65px);
-        letter-spacing: -2.5px;
-    }
-
-    .role {
-        margin-top: 22px;
-        font-size: 16px;
-        padding: 11px 17px;
-    }
-
-    .role i {
-        font-size: 19px;
-    }
-
-    .description {
-        font-size: 14px;
-        line-height: 1.8;
-        margin-top: 20px;
-    }
-
-    .founder {
-        justify-content: center;
-        font-size: 14px;
-    }
-
-    .actions {
-        justify-content: center;
-        width: 100%;
-        gap: 11px;
-        margin-top: 29px;
-    }
-
-    .btn {
-        min-height: 49px;
-        padding: 0 19px;
-        font-size: 13px;
-    }
-
-    .social-area {
-        justify-content: center;
-        margin-top: 29px;
-    }
-
-    .social-caption {
-        display: none;
-    }
-
-    .hero-visual {
-        width: 100%;
-        height: 70vw;
-        min-height: 480px;
-        max-height: 610px;
-
-        align-items: flex-end;
-        justify-content: center;
-    }
-
-    .portrait {
-        width: min(85%, 420px);
-        height: 95%;
-        align-items: flex-end;
-    }
-
-    .portrait img {
-        height: 120%;
-        object-position: center bottom;
-    }
-
-    .visual-circle {
-        width: 75%;
-    }
-
-    .tech-icon {
-        width: 48px;
-        height: 48px;
-        border-radius: 13px;
-        font-size: 22px;
-    }
-
-    .signature {
-        bottom: 7%;
-        right: 8%;
-    }
-}
-
-/* ================= SMALL MOBILE ================= */
-
-@media (max-width: 390px) {
-
-    .hero-content {
-        padding-left: 17px;
-        padding-right: 17px;
-    }
-
-    .brand {
-        gap: 9px;
-    }
-
-    .brand-name {
-        font-size: 18px;
-    }
-
-    .brand-divider {
-        margin: 0 4px;
-    }
-
-    .brand-tagline {
-        font-size: 9px;
-    }
-
-    .hero h1 {
-        font-size: 40px;
-        letter-spacing: -2px;
-    }
-
-    .role {
-        font-size: 13px;
-        gap: 8px;
-    }
-
-    .actions {
-        flex-direction: column;
-    }
-
-    .btn {
-        width: 100%;
-    }
-
-    .social {
-        gap: 9px;
-    }
-
-    .social a,
-    .share-button {
-        width: 43px;
-        height: 43px;
-    }
-
-    .hero-visual {
-        height: 100vw;
-        min-height: 390px;
-    }
-
-    .tech-icon {
-        width: 42px;
-        height: 42px;
-        font-size: 19px;
-    }
-}
-
-/* ================= ACCESSIBILITY ================= */
-
-a:focus-visible,
-button:focus-visible {
-    outline: 3px solid #60a5fa;
-    outline-offset: 4px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
-    }
-}
-
-
-
-
-
-/* =========================================
+        /* =========================================
    BOTTOM BLUE WAVE - PHOTO BACKGROUND
 ========================================= */
 
-.hero-visual {
-    position: relative;
-    /* overflow: hidden; */
-    isolation: isolate;
-}
+        .hero-visual {
+            position: relative;
+            /* overflow: hidden; */
+            isolation: isolate;
+        }
 
-/* Blue curved background */
-.hero-visual::after {
-    content: "";
-    position: absolute;
+        /* Blue curved background */
+        .hero-visual::after {
+            content: "";
+            position: absolute;
 
-    left: -5%;
-    bottom: -50px;
+            left: -5%;
+            bottom: -50px;
 
-    width: 135%;
-    height: 135px;
-    height: 15%;
+            width: 135%;
+            height: 135px;
+            height: 15%;
 
-    background: linear-gradient(
-        110deg,
-        #087bff,
-        #0752d8,
-        #0639a9
-    );
+            background: linear-gradient(110deg,
+                    #087bff,
+                    #0752d8,
+                    #0639a9);
 
-    border-top: 7px solid rgba(255, 255, 255, .95);
+            border-top: 7px solid rgba(255, 255, 255, .95);
 
-    border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+            border-radius: 50% 50% 0 0 / 38% 38% 0 0;
 
-    transform: rotate(-9deg);
+            transform: rotate(-9deg);
 
-    z-index: 99;
-    pointer-events: none;
-}
+            z-index: 99;
+            pointer-events: none;
+        }
 
-/* Photo stays above the wave */
-.portrait {
-    position: relative;
-    z-index: 2;
-}
+        /* Photo stays above the wave */
+        .portrait {
+            position: relative;
+            z-index: 2;
+        }
 
-/* Signature stays above everything */
-/* .signature {
+        /* Signature stays above everything */
+        /* .signature {
     z-index: 5;
 } */
 
-/* Mobile adjustment */
-@media (max-width: 720px) {
-    .hero-visual::after {
-        height: 90px;
-        bottom: -38px;
-        border-top-width: 5px;
-    }
-}
-
-
-</style>
+        /* Mobile adjustment */
+        @media (max-width: 720px) {
+            .hero-visual::after {
+                height: 90px;
+                bottom: -38px;
+                border-top-width: 5px;
+            }
+        }
+    </style>
 
 </head>
 
@@ -1987,10 +1221,8 @@ button:focus-visible {
 
                 <div class="actions">
 
-                    <a href="https://codersusheel.netlify.app/"
-                       class="btn btn-primary"
-                       target="_blank"
-                       rel="noopener noreferrer">
+                    <a href="https://codersusheel.netlify.app/" class="btn btn-primary" target="_blank"
+                        rel="noopener noreferrer">
 
                         <i class="fas fa-rocket"></i>
                         Explore Portfolio
@@ -1998,10 +1230,8 @@ button:focus-visible {
 
                     </a>
 
-                    <a href="https://github.com/codersusheel"
-                       class="btn btn-outline"
-                       target="_blank"
-                       rel="noopener noreferrer">
+                    <a href="https://github.com/codersusheel" class="btn btn-outline" target="_blank"
+                        rel="noopener noreferrer">
 
                         <i class="fab fa-github"></i>
                         GitHub Profile
@@ -2016,37 +1246,28 @@ button:focus-visible {
 
                     <div class="social">
 
-                        <a href="https://github.com/codersusheel"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="GitHub">
+                        <a href="https://github.com/codersusheel" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
 
                             <i class="fab fa-github"></i>
 
                         </a>
 
-                        <a href="https://www.linkedin.com/in/codersusheel/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/codersusheel/" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
 
                             <i class="fab fa-linkedin-in"></i>
 
                         </a>
 
-                        <a href="https://www.instagram.com/codersusheel/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="Instagram">
+                        <a href="https://www.instagram.com/codersusheel/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
 
                             <i class="fab fa-instagram"></i>
 
                         </a>
 
-                        <button class="share-button"
-                                type="button"
-                                onclick="sharePage()"
-                                aria-label="Share profile">
+                        <button class="share-button" type="button" onclick="sharePage()" aria-label="Share profile">
 
                             <i class="fas fa-share-nodes"></i>
 
@@ -2092,11 +1313,8 @@ button:focus-visible {
 
                 <div class="portrait">
 
-                    <img
-                        src="/roots/assets/img/background.png"
-                        alt="Susheel Kumar Prajapati - Codersusheel"
-                        fetchpriority="high"
-                        decoding="async">
+                    <img src="/roots/assets/img/background.png" alt="Susheel Kumar Prajapati - Codersusheel"
+                        fetchpriority="high" decoding="async">
 
                 </div>
 
@@ -2153,4 +1371,5 @@ button:focus-visible {
     </script>
 
 </body>
+
 </html>
