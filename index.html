@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <!-- ================= BASIC ================= -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>codersusheel | Susheel Kumar – Full Stack Developer</title>
+
+    <link rel="canonical" href="https://codersusheel.github.io/">
+    <link rel="icon" href="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp" type="image/png">
+
+    <!-- ================= SEO ================= -->
+    <meta name="description"
+        content="codersusheel (Susheel Kumar) is a Full Stack Developer specializing in Web Development, App Development, JavaScript, React, Node.js, and real-world coding projects.">
+
+    <meta name="keywords"
+        content="codersusheel,SushilCoder, Susheel Kumar, Full Stack Developer, Web Developer, App Developer, JavaScript, React, Node.js, Coding Projects">
+
+    <meta name="author" content="Susheel Kumar">
+    <meta name="robots" content="index, follow">
+    <meta property="og:site_name" content="codersusheel" />
+
+    <!-- ================= OPEN GRAPH (FB / WhatsApp) ================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codersusheel.netlify.app/">
+    <meta property="og:title" content="codersusheel | Full Stack Developer">
+    <meta property="og:description"
+        content="Professional Full Stack Developer building modern web & app solutions using JavaScript, React & Node.js.">
+    <meta property="og:image" content="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp">
+    <meta property="og:site_name" content="codersusheel">
+
+    <!-- ================= TWITTER ================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="codersusheel – Full Stack Developer">
+    <meta name="twitter:description"
+        content="Web & App Developer sharing coding projects and tutorials.">
+    <meta name="twitter:image" content="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp">
+
+    <!-- ================= PWA ================= -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="apple-touch-icon" href="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp">
+
+    <!-- ================= PERFORMANCE ================= -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+
+<!-- Font Awesome -->
+
+<!-- Google Font -->
+
+<style>
+/* ================= GLOBAL ================= */
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+    font-family:'Poppins', sans-serif;
+    overflow-x:hidden;
+    background:#f8fbff;
+    color:#333;
+}
+
+/* ================= HERO ================= */
+.hero{
+    width:100%;
+    height:100vh;
+    min-height:100vh;
+    max-width:1500px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+
+    padding:70px;
+    overflow:hidden;
+}
+
+/* ================= LEFT ================= */
+.hero-left{
+    flex:1;
+    max-width:600px;
+}
+
+.greeting{
+    font-size:1.4rem;
+    margin-bottom:10px;
+    text-shadow:0 0 10px #5b029b;
+}
+
+.title-3d{
+    font-size:4rem;
+    font-weight:800;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.title-3d span{
+    color:rgb(0,100,255);
+    text-shadow:0 0 20px rgba(0,100,255,.4);
+}
+
+.sub{
+    font-size:1.2rem;
+    line-height:1.6;
+    max-width:500px;
+}
+
+/* ================= BUTTON ================= */
+.btn{
+    margin-top:25px;
+    padding:12px 32px;
+    font-size:1.1rem;
+    border-radius:12px;
+    border:2px solid rgb(0,100,255);
+    color:rgb(0,100,255);
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:rgb(0,100,255);
+    color:#fff;
+    box-shadow:0 0 20px rgb(0,100,255);
+}
+
+/* ================= SOCIAL ================= */
+.social-icons{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+}
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:rgba(0,234,255,.1);
+    color:rgb(0,100,255);
+    border:1px solid rgba(0,234,255,.3);
+    font-size:1.2rem;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:rgb(0,100,255);
+    color:#fff;
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,234,255,.4);
+}
+
+/* ================= RIGHT ================= */
+.hero-right{
+    flex:1;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* ================= 3D CARD ================= */
+.card3d{
+    width:500px;
+    height:500px;
+    border-radius:25px;
+    background:#0f172a;
+    border:1px solid rgba(0,100,255,.4);
+    box-shadow:0 0 40px rgba(0,100,255,.4);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.cube{
+    width:280px;
+    height:280px;
+    border-radius:20px;
+    overflow:hidden;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:linear-gradient(135deg, rgba(0,100,255,.6), rgba(0,59,255,.6));
+    border:2px solid rgb(0,100,255);
+    box-shadow:0 0 25px rgba(0,100,255,.6);
+
+    animation:float 3s ease-in-out infinite alternate;
+}
+
+.cube img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes float{
+    from{transform:translateY(-12px) rotateY(0deg);}
+    to{transform:translateY(12px) rotateY(20deg);}
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        height:auto;
+        min-height:100vh;
+        padding:30px 20px;
+        text-align:center;
+    }
+
+    .title-3d{
+        font-size:3rem;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+}
+
+@media(max-width:480px){
+    .title-3d{
+        font-size:2.4rem;
+    }
+
+    .sub{
+        font-size:1rem;
+    }
+
+    .card3d{
+        width:250px;
+        height:250px;
+    }
+
+    .cube{
+        width:140px;
+        height:140px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+        <p class="greeting">Hi, I am codersusheel</p>
+
+        <h2 class="title-3d">
+            I'm a <span>Full Stack Developer</span>
+        </h2>
+
+        <p class="sub">
+            I am an IT student and full-stack developer who enjoys building practical
+            projects and participating in hackathons to sharpen my skills.
+        </p>
+
+        <a href="https://codersusheel.netlify.app/" class="btn">
+            <i class="fas fa-briefcase"></i> View main site
+        </a>
+
+        <div class="social-icons">
+            <a href="https://github.com/codersusheel/"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/codersusheel/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/codersusheel/"><i class="fab fa-instagram"></i></a>
+            <a onclick="sharePage()"><i class="fas fa-share"></i></a>
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="hero-right">
+        <div class="card3d">
+            <div class="cube">
+                <img src="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp" alt="codersusheel img">
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<script>
+function sharePage(){
+    if(navigator.share){
+        navigator.share({
+            title:document.title,
+            url:location.href
+        });
+    }else{
+        alert("Sharing not supported");
+    }
+}
+</script>
+
+</body>
+</html>
+
