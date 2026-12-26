@@ -1,324 +1,2156 @@
-
 <!DOCTYPE html>
 <html lang="en-IN">
+
 <head>
-    <!-- ================= BASIC ================= -->
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>codersusheel | Susheel Kumar – Full Stack Developer</title>
+    <title>Susheel Kumar Prajapati | Codersusheel</title>
 
-    <link rel="canonical" href="https://codersusheel.github.io/">
-    <link rel="icon" href="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp" type="image/png">
-
-    <!-- ================= SEO ================= -->
     <meta name="description"
-        content="codersusheel (Susheel Kumar) is a Full Stack Developer specializing in Web Development, App Development, JavaScript, React, Node.js, and real-world coding projects.">
+        content="Susheel Kumar Prajapati, known as Codersusheel, is a Full Stack Software Engineer and Founder of Haproven Tech Community.">
 
     <meta name="keywords"
-        content="codersusheel,SushilCoder, Susheel Kumar, Full Stack Developer, Web Developer, App Developer, JavaScript, React, Node.js, Coding Projects">
+        content="Susheel Kumar Prajapati, Susheel Kumar, Codersusheel, Full Stack Software Engineer, Haproven">
 
-    <meta name="author" content="Susheel Kumar">
+    <meta name="author" content="Susheel Kumar Prajapati">
     <meta name="robots" content="index, follow">
-    <meta property="og:site_name" content="codersusheel" />
+    <meta name="theme-color" content="#f5f8ff">
 
-    <!-- ================= OPEN GRAPH (FB / WhatsApp) ================= -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://codersusheel.netlify.app/">
-    <meta property="og:title" content="codersusheel | Full Stack Developer">
+    <link rel="canonical" href="https://codersusheel.netlify.app/">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Susheel Kumar Prajapati | Codersusheel">
     <meta property="og:description"
-        content="Professional Full Stack Developer building modern web & app solutions using JavaScript, React & Node.js.">
-    <meta property="og:image" content="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp">
-    <meta property="og:site_name" content="codersusheel">
+        content="Full Stack Software Engineer | Founder of Haproven Tech Community.">
+    <meta property="og:url" content="https://codersusheel.netlify.app/">
+    <meta property="og:image"
+        content="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp">
 
-    <!-- ================= TWITTER ================= -->
+    <!-- TWITTER -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="codersusheel – Full Stack Developer">
+    <meta name="twitter:title" content="Susheel Kumar Prajapati | Codersusheel">
     <meta name="twitter:description"
-        content="Web & App Developer sharing coding projects and tutorials.">
-    <meta name="twitter:image" content="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp">
+        content="Building practical web applications, APIs and technology projects.">
+    <meta name="twitter:image"
+        content="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp">
 
-    <!-- ================= PWA ================= -->
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#2563eb">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <link rel="apple-touch-icon" href="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp">
+    <!-- PERFORMANCE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- ================= PERFORMANCE ================= -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-    
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- PERSON SCHEMA -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Susheel Kumar Prajapati",
+        "alternateName": ["Susheel Kumar", "Codersusheel"],
+        "url": "https://codersusheel.netlify.app/",
+        "image": "https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp",
+        "jobTitle": "Full Stack Software Engineer",
+        "description": "Full Stack Software Engineer and Founder of Haproven Tech Community.",
+        "sameAs": [
+            "https://github.com/codersusheel",
+            "https://www.linkedin.com/in/codersusheel/",
+            "https://www.instagram.com/codersusheel/"
+        ]
+    }
+    </script>
+
+    <!-- <style>
+
+        /* ================= RESET ================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --blue: #0866f5;
+            --blue-dark: #0348c7;
+            --navy: #071b49;
+            --text: #101b36;
+            --muted: #64718d;
+            --purple: #a020d9;
+            --white: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            width: 100%;
+            min-height: 100vh;
+            font-family: 'Inter', sans-serif;
+            background: #f5f8ff;
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            position: relative;
+            width: 100%;
+            min-height: 100svh;
+            display: grid;
+            grid-template-columns: 1.08fr .92fr;
+            align-items: center;
+            overflow: hidden;
+            isolation: isolate;
+            background:
+                radial-gradient(ellipse at 65% 50%,
+                    rgba(75, 145, 255, .12),
+                    transparent 48%),
+                linear-gradient(115deg,
+                    #ffffff 0%,
+                    #f1f6ff 53%,
+                    #e3edff 100%);
+        }
+
+        /* ================= BACKGROUND ================= */
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 680px;
+            height: 680px;
+            border-radius: 50%;
+            right: -250px;
+            top: -260px;
+            background: rgba(37, 99, 235, .06);
+            z-index: -1;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            left: -350px;
+            bottom: -350px;
+            background: rgba(37, 99, 235, .06);
+            z-index: -1;
+        }
+
+        /* ================= CONTENT ================= */
+
+        .hero-content {
+            width: 100%;
+            max-width: 850px;
+            padding: 55px 30px 55px clamp(25px, 7vw, 110px);
+            position: relative;
+            z-index: 3;
+        }
+
+        /* ================= BRAND ================= */
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: clamp(50px, 8vh, 85px);
+        }
+
+        .brand-icon {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            color: white;
+            background: linear-gradient(135deg, #087bff, #063fc4);
+            border-radius: 13px;
+            font-size: 21px;
+            box-shadow: 0 7px 20px rgba(8, 102, 245, .25);
+        }
+
+        .brand-name {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: var(--navy);
+        }
+
+        .brand-divider {
+            width: 1px;
+            height: 34px;
+            background: #bdcbe4;
+            margin: 0 9px;
+        }
+
+        .brand-tagline {
+            color: #7180a2;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        /* ================= HEADING ================= */
+
+        .greeting {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--navy);
+            font-size: clamp(17px, 2vw, 23px);
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .greeting::after {
+            content: "";
+            width: 75px;
+            height: 3px;
+            border-radius: 5px;
+            background: var(--blue);
+        }
+
+        .hero h1 {
+            font-size: clamp(43px, 6.2vw, 88px);
+            line-height: .99;
+            font-weight: 900;
+            letter-spacing: -4px;
+            color: #091a40;
+        }
+
+        .hero h1 span {
+            display: block;
+            color: var(--blue);
+        }
+
+        .verified {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .37em;
+            vertical-align: middle;
+            margin-left: 5px;
+            color: var(--blue);
+        }
+
+        /* ================= ROLE ================= */
+
+        .role {
+            display: inline-flex;
+            align-items: center;
+            gap: 13px;
+            padding: 12px 22px;
+            margin-top: 27px;
+
+            color: #102c66;
+            background: linear-gradient(110deg, #dce8ff, #e9f0ff);
+            border: 1px solid #c9dcff;
+            border-radius: 50px;
+
+            font-size: clamp(14px, 1.8vw, 22px);
+            font-weight: 750;
+
+            box-shadow: 0 7px 20px rgba(37, 99, 235, .08);
+        }
+
+        .role i {
+            color: var(--blue);
+            font-size: 23px;
+        }
+
+        /* ================= DESCRIPTION ================= */
+
+        .description {
+            max-width: 600px;
+            margin-top: 25px;
+            color: #435273;
+            font-size: clamp(14px, 1.35vw, 17px);
+            font-weight: 500;
+            line-height: 1.85;
+        }
+
+        /* ================= FOUNDER ================= */
+
+        .founder {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            margin-top: 21px;
+            font-size: clamp(14px, 1.4vw, 18px);
+            font-weight: 700;
+            color: #102047;
+        }
+
+        .founder i {
+            color: var(--purple);
+            font-size: 22px;
+        }
+
+        .founder span {
+            color: var(--purple);
+        }
+
+        /* ================= BUTTONS ================= */
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 37px;
+        }
+
+        .btn {
+            min-height: 55px;
+            padding: 0 25px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 700;
+
+            transition: .3s ease;
+        }
+
+        .btn-primary {
+            color: white;
+            background: linear-gradient(120deg, #0875ff, #0648d8);
+            box-shadow: 0 9px 25px rgba(8, 102, 245, .23);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 13px 30px rgba(8, 102, 245, .32);
+        }
+
+        .btn-outline {
+            color: var(--navy);
+            border: 1.5px solid #8296c5;
+            background: rgba(255, 255, 255, .65);
+        }
+
+        .btn-outline:hover {
+            background: white;
+            border-color: var(--blue);
+            color: var(--blue);
+            transform: translateY(-4px);
+        }
+
+        .btn i {
+            font-size: 18px;
+        }
+
+        /* ================= SOCIAL ================= */
+
+        .social-area {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .social a,
+        .share-button {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+
+            color: #172d5a;
+            background: rgba(255, 255, 255, .9);
+            border: 1px solid #e1e9f8;
+            border-radius: 50%;
+
+            font-size: 19px;
+            cursor: pointer;
+            transition: .25s ease;
+            box-shadow: 0 5px 15px rgba(25, 60, 120, .07);
+        }
+
+        .social a:hover,
+        .share-button:hover {
+            color: white;
+            background: var(--blue);
+            border-color: var(--blue);
+            transform: translateY(-5px);
+        }
+
+        .social-caption {
+            padding-left: 22px;
+            border-left: 1px solid #b8c8e4;
+            color: #7183ad;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        /* ================= VISUAL SIDE ================= */
+
+        .hero-visual {
+            position: relative;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* background:
+                linear-gradient(140deg,
+                    #086cf6 0%,
+                    #0644c6 55%,
+                    #061d65 100%);
+            overflow: hidden; */
+            isolation: isolate;
+        }
+
+        /* Background dots */
+
+        .hero-visual::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            opacity: .25;
+            background-image: radial-gradient(#b5d9ff 1.3px, transparent 1.3px);
+            background-size: 22px 22px;
+            mask-image: linear-gradient(to bottom, black, transparent 75%);
+            z-index: -1;
+        }
+
+        /* Background glow */
+
+        .visual-glow {
+            position: absolute;
+            width: 440px;
+            height: 440px;
+            border-radius: 50%;
+            background: #00baff;
+            filter: blur(110px);
+            opacity: .3;
+        }
+
+        .visual-circle {
+            position: absolute;
+            width: min(80%, 450px);
+            aspect-ratio: 1;
+            border: 2px solid rgba(117, 221, 255, .7);
+            border-radius: 50%;
+            box-shadow:
+                0 0 25px rgba(0, 191, 255, .5),
+                inset 0 0 30px rgba(0, 191, 255, .15);
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        /* ================= PROFILE IMAGE ================= */
+
+        .portrait {
+            position: relative;
+            z-index: 2;
+            width: min(90%, 490px);
+            height: min(82svh, 700px);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+        }
+
+        .portrait img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center bottom;
+            filter: drop-shadow(0 15px 35px rgba(0, 0, 0, .25));
+            animation: portraitFloat 5s ease-in-out infinite;
+        }
+
+        /* ================= TECH FLOATING ICONS ================= */
+
+        .tech-icon {
+            position: absolute;
+            z-index: 4;
+            width: 66px;
+            height: 66px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255, 255, 255, .35);
+            border-radius: 17px;
+            background: rgba(255, 255, 255, .13);
+            backdrop-filter: blur(12px);
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .tech-one {
+            top: 16%;
+            left: 9%;
+            color: #75e4ff;
+        }
+
+        .tech-two {
+            top: 17%;
+            right: 10%;
+            color: #ffe16c;
+            animation-delay: .8s;
+        }
+
+        .tech-three {
+            top: 42%;
+            left: 5%;
+            animation-delay: 1.4s;
+        }
+
+        .tech-four {
+            top: 43%;
+            right: 5%;
+            color: #8bff9a;
+            animation-delay: .5s;
+        }
+
+        /* ================= SIGNATURE ================= */
+
+        .signature {
+            position: absolute;
+            z-index: 5;
+            right: 7%;
+            bottom: 9%;
+            color: rgba(255, 255, 255, .92);
+            font-size: clamp(15px, 2vw, 24px);
+            font-weight: 600;
+            font-style: italic;
+            letter-spacing: 1px;
+            transform: rotate(-7deg);
+            text-shadow: 0 3px 15px rgba(0, 0, 0, .2);
+        }
+
+        /* ================= ANIMATIONS ================= */
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-13px);
+            }
+        }
+
+        @keyframes portraitFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: .7;
+            }
+
+            50% {
+                transform: scale(1.05);
+                opacity: 1;
+            }
+        }
+
+        /* ================= TABLET ================= */
+
+        @media (max-width: 1050px) {
+
+            .hero {
+                grid-template-columns: 1fr .85fr;
+            }
+
+            .hero-content {
+                padding-left: 35px;
+                padding-right: 15px;
+            }
+
+            .hero h1 {
+                letter-spacing: -2.5px;
+            }
+
+            .brand {
+                margin-bottom: 55px;
+            }
+
+            .brand-tagline {
+                display: none;
+            }
+
+            .portrait {
+                width: 100%;
+            }
+
+            .tech-icon {
+                width: 53px;
+                height: 53px;
+                font-size: 24px;
+            }
+
+            .social-caption {
+                display: none;
+            }
+        }
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 720px) {
+
+            .hero {
+                display: flex;
+                flex-direction: column;
+                min-height: auto;
+                background: #f5f8ff;
+            }
+
+            .hero-content {
+                max-width: 600px;
+                padding: 35px 23px 30px;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .brand {
+                margin-bottom: 43px;
+                justify-content: center;
+            }
+
+            .brand-tagline {
+                display: block;
+                font-size: 10px;
+                letter-spacing: 1px;
+            }
+
+            .greeting {
+                justify-content: center;
+            }
+
+            .greeting::after {
+                width: 40px;
+            }
+
+            .hero h1 {
+                font-size: clamp(43px, 10vw, 65px);
+                letter-spacing: -2.5px;
+            }
+
+            .role {
+                margin-top: 22px;
+                font-size: 16px;
+                padding: 11px 17px;
+            }
+
+            .role i {
+                font-size: 19px;
+            }
+
+            .description {
+                font-size: 14px;
+                line-height: 1.8;
+                margin-top: 20px;
+            }
+
+            .founder {
+                justify-content: center;
+                font-size: 14px;
+                flex-wrap: wrap;
+            }
+
+            .actions {
+                justify-content: center;
+                width: 100%;
+                gap: 11px;
+                margin-top: 29px;
+            }
+
+            .btn {
+                min-height: 49px;
+                padding: 0 19px;
+                font-size: 13px;
+            }
+
+            .social-area {
+                justify-content: center;
+                margin-top: 29px;
+            }
+
+            .hero-visual {
+                width: 100%;
+                min-height: 480px;
+                height: 70vw;
+                max-height: 610px;
+            }
+
+            .portrait {
+                width: min(85%, 420px);
+                height: 95%;
+            }
+
+            .visual-circle {
+                width: 75%;
+            }
+
+            .tech-icon {
+                width: 48px;
+                height: 48px;
+                border-radius: 13px;
+                font-size: 22px;
+            }
+
+            .signature {
+                bottom: 7%;
+                right: 8%;
+            }
+        }
+
+        /* ================= SMALL MOBILE ================= */
+
+        @media (max-width: 390px) {
+
+            .hero-content {
+                padding-left: 17px;
+                padding-right: 17px;
+            }
+
+            .brand {
+                gap: 9px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+            }
+
+            .brand-divider {
+                margin: 0 4px;
+            }
+
+            .brand-tagline {
+                font-size: 9px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+                letter-spacing: -2px;
+            }
+
+            .role {
+                font-size: 13px;
+                gap: 8px;
+            }
+
+            .actions {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .social {
+                gap: 9px;
+            }
+
+            .social a,
+            .share-button {
+                width: 43px;
+                height: 43px;
+            }
+
+            .hero-visual {
+                min-height: 390px;
+            }
+
+            .tech-icon {
+                width: 42px;
+                height: 42px;
+                font-size: 19px;
+            }
+        }
+
+        /* ================= ACCESSIBILITY ================= */
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid #60a5fa;
+            outline-offset: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+    </style> -->
 
 
-<!-- Font Awesome -->
-
-<!-- Google Font -->
 
 <style>
-/* ================= GLOBAL ================= */
-*{
+
+/* =========================================
+   CODERSUSHEEL - COMPLETE HERO CSS
+   Premium Blue | Responsive | 100VH
+========================================= */
+
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-html, body{
-    width:100%;
-    height:100%;
-    margin:0;
-    padding:0;
-    font-family:'Poppins', sans-serif;
-    overflow-x:hidden;
-    background:#f8fbff;
-    color:#333;
+:root {
+    --blue: #0866f5;
+    --blue-dark: #0348c7;
+    --navy: #071b49;
+    --text: #101b36;
+    --muted: #64718d;
+    --purple: #a020d9;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: #f5f8ff;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
 }
 
 /* ================= HERO ================= */
-.hero{
-    width:100%;
-    height:100vh;
-    min-height:100vh;
-    max-width:1500px;
-    margin:auto;
 
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:40px;
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 0;
 
-    padding:70px;
-    overflow:hidden;
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    align-items: stretch;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        radial-gradient(
+            ellipse at 65% 50%,
+            rgba(75, 145, 255, .12),
+            transparent 48%
+        ),
+        linear-gradient(
+            115deg,
+            #ffffff 0%,
+            #f1f6ff 53%,
+            #e3edff 100%
+        );
 }
 
-/* ================= LEFT ================= */
-.hero-left{
-    flex:1;
-    max-width:600px;
+/* ================= BACKGROUND ================= */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 680px;
+    height: 680px;
+    border-radius: 50%;
+    right: -250px;
+    top: -260px;
+    background: rgba(37, 99, 235, .06);
+    z-index: -1;
+    pointer-events: none;
 }
 
-.greeting{
-    font-size:1.4rem;
-    margin-bottom:10px;
-    text-shadow:0 0 10px #5b029b;
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    left: -350px;
+    bottom: -350px;
+    background: rgba(37, 99, 235, .06);
+    z-index: -1;
+    pointer-events: none;
 }
 
-.title-3d{
-    font-size:4rem;
-    font-weight:800;
-    line-height:1.1;
-    margin-bottom:20px;
+/* ================= LEFT CONTENT ================= */
+
+.hero-content {
+    width: 100%;
+    height: 100%;
+    max-width: 850px;
+
+    padding:
+        25px
+        25px
+        25px
+        clamp(25px, 7vw, 110px);
+
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
-.title-3d span{
-    color:rgb(0,100,255);
-    text-shadow:0 0 20px rgba(0,100,255,.4);
+/* ================= BRAND ================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: clamp(25px, 5vh, 65px);
 }
 
-.sub{
-    font-size:1.2rem;
-    line-height:1.6;
-    max-width:500px;
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    color: white;
+    background: linear-gradient(135deg, #087bff, #063fc4);
+    border-radius: 13px;
+    font-size: 21px;
+
+    box-shadow: 0 7px 20px rgba(8, 102, 245, .25);
 }
 
-/* ================= BUTTON ================= */
-.btn{
-    margin-top:25px;
-    padding:12px 32px;
-    font-size:1.1rem;
-    border-radius:12px;
-    border:2px solid rgb(0,100,255);
-    color:rgb(0,100,255);
-    text-decoration:none;
-    display:inline-flex;
-    align-items:center;
-    gap:10px;
-    font-weight:600;
-    transition:.3s;
+.brand-name {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--navy);
+    white-space: nowrap;
 }
 
-.btn:hover{
-    background:rgb(0,100,255);
-    color:#fff;
-    box-shadow:0 0 20px rgb(0,100,255);
+.brand-divider {
+    width: 1px;
+    height: 34px;
+    background: #bdcbe4;
+    margin: 0 9px;
+}
+
+.brand-tagline {
+    color: #7180a2;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+/* ================= GREETING ================= */
+
+.greeting {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: var(--navy);
+    font-size: clamp(17px, 2vw, 23px);
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.greeting::after {
+    content: "";
+    width: 75px;
+    height: 3px;
+    border-radius: 5px;
+    background: var(--blue);
+}
+
+/* ================= NAME ================= */
+
+.hero h1 {
+    font-size: clamp(43px, 6.2vw, 88px);
+    line-height: .99;
+    font-weight: 900;
+    letter-spacing: -4px;
+    color: #091a40;
+    overflow-wrap: anywhere;
+}
+
+.hero h1 > span {
+    display: block;
+    color: var(--blue);
+}
+
+.verified {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .37em;
+    vertical-align: middle;
+    margin-left: 5px;
+    color: var(--blue);
+}
+
+/* ================= ROLE ================= */
+
+.role {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+
+    width: fit-content;
+    max-width: 100%;
+
+    padding: 12px 22px;
+    margin-top: 27px;
+
+    color: #102c66;
+    background: linear-gradient(110deg, #dce8ff, #e9f0ff);
+    border: 1px solid #c9dcff;
+    border-radius: 50px;
+
+    font-size: clamp(14px, 1.8vw, 22px);
+    font-weight: 750;
+
+    box-shadow: 0 7px 20px rgba(37, 99, 235, .08);
+}
+
+.role i {
+    color: var(--blue);
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+/* ================= DESCRIPTION ================= */
+
+.description {
+    max-width: 600px;
+    margin-top: 25px;
+
+    color: #435273;
+    font-size: clamp(14px, 1.35vw, 17px);
+    font-weight: 500;
+    line-height: 1.85;
+}
+
+/* ================= FOUNDER ================= */
+
+.founder {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 11px;
+
+    margin-top: 21px;
+
+    font-size: clamp(14px, 1.4vw, 18px);
+    font-weight: 700;
+    color: #102047;
+}
+
+.founder i {
+    color: var(--purple);
+    font-size: 22px;
+}
+
+.founder span {
+    color: var(--purple);
+}
+
+/* ================= BUTTONS ================= */
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 37px;
+}
+
+.btn {
+    min-height: 55px;
+    padding: 0 25px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    border-radius: 50px;
+
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: .3s ease;
+}
+
+.btn-primary {
+    color: white;
+    background: linear-gradient(120deg, #0875ff, #0648d8);
+    box-shadow: 0 9px 25px rgba(8, 102, 245, .23);
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 13px 30px rgba(8, 102, 245, .32);
+}
+
+.btn-outline {
+    color: var(--navy);
+    border: 1.5px solid #8296c5;
+    background: rgba(255, 255, 255, .65);
+}
+
+.btn-outline:hover {
+    background: white;
+    border-color: var(--blue);
+    color: var(--blue);
+    transform: translateY(-4px);
+}
+
+.btn i {
+    font-size: 18px;
 }
 
 /* ================= SOCIAL ================= */
-.social-icons{
-    margin-top:30px;
-    display:flex;
-    gap:15px;
+
+.social-area {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
 }
 
-.social-icons a{
-    width:45px;
-    height:45px;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    background:rgba(0,234,255,.1);
-    color:rgb(0,100,255);
-    border:1px solid rgba(0,234,255,.3);
-    font-size:1.2rem;
-    transition:.3s;
+.social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.social-icons a:hover{
-    background:rgb(0,100,255);
-    color:#fff;
-    transform:translateY(-5px);
-    box-shadow:0 5px 15px rgba(0,234,255,.4);
+.social a,
+.share-button {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    color: #172d5a;
+    background: rgba(255, 255, 255, .9);
+    border: 1px solid #e1e9f8;
+    border-radius: 50%;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    transition: .25s ease;
+    box-shadow: 0 5px 15px rgba(25, 60, 120, .07);
 }
 
-/* ================= RIGHT ================= */
-.hero-right{
-    flex:1;
-    height:100%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
+.social a:hover,
+.share-button:hover {
+    color: white;
+    background: var(--blue);
+    border-color: var(--blue);
+    transform: translateY(-5px);
 }
 
-/* ================= 3D CARD ================= */
-.card3d{
-    width:500px;
-    height:500px;
-    border-radius:25px;
-    background:#0f172a;
-    border:1px solid rgba(0,100,255,.4);
-    box-shadow:0 0 40px rgba(0,100,255,.4);
+.social-caption {
+    padding-left: 22px;
+    border-left: 1px solid #b8c8e4;
 
-    display:flex;
-    align-items:center;
-    justify-content:center;
+    color: #7183ad;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    white-space: nowrap;
 }
 
-.cube{
-    width:280px;
-    height:280px;
-    border-radius:20px;
-    overflow:hidden;
+/* ================= RIGHT VISUAL ================= */
 
-    display:flex;
-    align-items:center;
-    justify-content:center;
+.hero-visual {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
 
-    background:linear-gradient(135deg, rgba(0,100,255,.6), rgba(0,59,255,.6));
-    border:2px solid rgb(0,100,255);
-    box-shadow:0 0 25px rgba(0,100,255,.6);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
 
-    animation:float 3s ease-in-out infinite alternate;
+    /* background:
+        linear-gradient(
+            140deg,
+            #086cf6 0%,
+            #0644c6 55%,
+            #061d65 100%
+        );
+
+    overflow: hidden; */
+    isolation: isolate;
 }
 
-.cube img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
+/* ================= DOT BACKGROUND ================= */
+
+.hero-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    opacity: .25;
+
+    /* background-image:
+        radial-gradient(
+            #3b5067 1.3px,
+            transparent 1.3px
+        ); */
+
+    background-size: 22px 22px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            black,
+            transparent 75%
+        );
+
+    z-index: -1;
 }
 
-/* ================= ANIMATION ================= */
-@keyframes float{
-    from{transform:translateY(-12px) rotateY(0deg);}
-    to{transform:translateY(12px) rotateY(20deg);}
+/* ================= GLOW ================= */
+
+.visual-glow {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    border-radius: 50%;
+
+    background: #00baff;
+    filter: blur(110px);
+    opacity: .3;
 }
 
-/* ================= RESPONSIVE ================= */
-@media(max-width:768px){
-    .hero{
-        flex-direction:column;
-        height:auto;
-        min-height:100vh;
-        padding:30px 20px;
-        text-align:center;
+/* ================= CIRCLE ================= */
+
+.visual-circle {
+    position: absolute;
+    width: min(80%, 450px);
+    aspect-ratio: 1;
+
+    border: 2px solid rgba(117, 221, 255, .7);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 25px rgba(0, 191, 255, .5),
+        inset 0 0 30px rgba(0, 191, 255, .15);
+
+    animation: pulse 4s ease-in-out infinite;
+}
+
+/* ================= PROFILE IMAGE ================= */
+
+.portrait {
+    position: relative;
+    z-index: 2;
+
+    width: min(90%, 520px);
+    height: 100%;
+    max-height: 100%;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.portrait img {
+    display: block;
+
+    width: 120%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center bottom;
+
+    filter:
+        drop-shadow(
+            0 15px 35px rgba(0, 0, 0, 0.612)
+        );
+
+    /* animation: portraitFloat 5s ease-in-out infinite; */
+}
+
+/* ================= FLOATING ICONS ================= */
+
+.tech-icon {
+    position: absolute;
+    z-index: 4;
+
+    width: 66px;
+    height: 66px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 17px;
+
+    background: rgba(255, 255, 255, .13);
+    backdrop-filter: blur(12px);
+
+    color: white;
+    font-size: 30px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+
+    animation: float 4s ease-in-out infinite;
+    background: #00000081;
+
+}
+
+.tech-one {
+    top: 16%;
+    left: 9%;
+    color: #75e4ff;
+    background: #00000081;
+
+}
+
+.tech-two {
+    top: 17%;
+    right: 10%;
+    color: #ffe16c;
+    animation-delay: .8s;
+    background: #00000081;
+
+}
+
+.tech-three {
+    top: 42%;
+    left: 5%;
+    animation-delay: 1.4s;
+}
+
+.tech-four {
+    top: 43%;
+    right: 5%;
+    color: #8bff9a;
+    animation-delay: .5s;
+    background: #00000081;
+
+
+}
+
+/* ================= SIGNATURE ================= */
+
+.signature {
+    position: absolute;
+    z-index: 1000;
+    right: 7%;
+    bottom: 4%;
+
+    color: rgba(255, 255, 255, .92);
+
+    font-size: clamp(14px, 1.9vw, 22px);
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 1px;
+
+    transform: rotate(-7deg);
+    text-shadow: 0 3px 15px rgba(0, 0, 0, .2);
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
     }
 
-    .title-3d{
-        font-size:3rem;
-    }
-
-    .social-icons{
-        justify-content:center;
+    50% {
+        transform: translateY(-13px);
     }
 }
 
-@media(max-width:480px){
-    .title-3d{
-        font-size:2.4rem;
+@keyframes portraitFloat {
+    0%, 100% {
+        transform: translateY(0);
     }
 
-    .sub{
-        font-size:1rem;
-    }
-
-    .card3d{
-        width:250px;
-        height:250px;
-    }
-
-    .cube{
-        width:140px;
-        height:140px;
+    50% {
+        transform: translateY(-7px);
     }
 }
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: .7;
+    }
+
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   DESKTOP HEIGHT CONTROL
+========================================= */
+
+@media (min-width: 721px) {
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .hero {
+        width: 100%;
+        height: 100vh;
+        height: 100svh;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .hero-content {
+        height: 100%;
+        min-height: 0;
+        justify-content: center;
+    }
+
+    .hero-visual {
+        height: 100%;
+        min-height: 0;
+        align-items: flex-end;
+    }
+
+    .portrait {
+        height: 100%;
+        max-height: 100%;
+        align-items: flex-end;
+    }
+
+    .portrait img {
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1050px) and (min-width: 721px) {
+
+    .hero {
+        grid-template-columns: 1.05fr .95fr;
+    }
+
+    .hero-content {
+        padding-left: 35px;
+        padding-right: 15px;
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 5.5vw, 65px);
+        letter-spacing: -2.5px;
+    }
+
+    .brand {
+        margin-bottom: 35px;
+    }
+
+    .brand-tagline {
+        display: none;
+    }
+
+    .portrait {
+        width: 100%;
+    }
+
+    .tech-icon {
+        width: 53px;
+        height: 53px;
+        font-size: 24px;
+    }
+
+    .social-caption {
+        display: none;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .actions {
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 0 17px;
+        font-size: 13px;
+    }
+}
+
+/* ================= SMALL LAPTOP ================= */
+
+@media (min-width: 721px) and (max-height: 750px) {
+
+    .hero-content {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .brand {
+        margin-bottom: 18px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .greeting {
+        margin-bottom: 10px;
+        font-size: 17px;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 4.5vw, 62px);
+        letter-spacing: -2px;
+    }
+
+    .role {
+        margin-top: 14px;
+        padding: 8px 15px;
+        font-size: 15px;
+    }
+
+    .role i {
+        font-size: 18px;
+    }
+
+    .description {
+        margin-top: 11px;
+        line-height: 1.55;
+        font-size: 12px;
+    }
+
+    .founder {
+        margin-top: 8px;
+        font-size: 13px;
+    }
+
+    .actions {
+        margin-top: 14px;
+    }
+
+    .btn {
+        min-height: 42px;
+        padding: 0 16px;
+        font-size: 12px;
+    }
+
+    .social-area {
+        margin-top: 13px;
+    }
+
+    .social a,
+    .share-button {
+        width: 37px;
+        height: 37px;
+        font-size: 16px;
+    }
+
+    .social {
+        gap: 8px;
+    }
+
+    .tech-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 720px) {
+
+    html,
+    body {
+        width: 100%;
+        height: auto;
+        min-height: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+        height: auto;
+        min-height: 100svh;
+
+        overflow: hidden;
+        background: #f5f8ff;
+    }
+
+    .hero-content {
+        width: 100%;
+        height: auto;
+        max-width: 600px;
+
+        padding: 35px 23px 30px;
+
+        margin: auto;
+
+        text-align: center;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .brand {
+        margin-bottom: 43px;
+        justify-content: center;
+    }
+
+    .brand-tagline {
+        display: block;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .greeting {
+        justify-content: center;
+    }
+
+    .greeting::after {
+        width: 40px;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 10vw, 65px);
+        letter-spacing: -2.5px;
+    }
+
+    .role {
+        margin-top: 22px;
+        font-size: 16px;
+        padding: 11px 17px;
+    }
+
+    .role i {
+        font-size: 19px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-top: 20px;
+    }
+
+    .founder {
+        justify-content: center;
+        font-size: 14px;
+    }
+
+    .actions {
+        justify-content: center;
+        width: 100%;
+        gap: 11px;
+        margin-top: 29px;
+    }
+
+    .btn {
+        min-height: 49px;
+        padding: 0 19px;
+        font-size: 13px;
+    }
+
+    .social-area {
+        justify-content: center;
+        margin-top: 29px;
+    }
+
+    .social-caption {
+        display: none;
+    }
+
+    .hero-visual {
+        width: 100%;
+        height: 70vw;
+        min-height: 480px;
+        max-height: 610px;
+
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .portrait {
+        width: min(85%, 420px);
+        height: 95%;
+        align-items: flex-end;
+    }
+
+    .portrait img {
+        height: 120%;
+        object-position: center bottom;
+    }
+
+    .visual-circle {
+        width: 75%;
+    }
+
+    .tech-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 13px;
+        font-size: 22px;
+    }
+
+    .signature {
+        bottom: 7%;
+        right: 8%;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 390px) {
+
+    .hero-content {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .brand-divider {
+        margin: 0 4px;
+    }
+
+    .brand-tagline {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .role {
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .social {
+        gap: 9px;
+    }
+
+    .social a,
+    .share-button {
+        width: 43px;
+        height: 43px;
+    }
+
+    .hero-visual {
+        height: 100vw;
+        min-height: 390px;
+    }
+
+    .tech-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 19px;
+    }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+
+
+
+/* =========================================
+   BOTTOM BLUE WAVE - PHOTO BACKGROUND
+========================================= */
+
+.hero-visual {
+    position: relative;
+    /* overflow: hidden; */
+    isolation: isolate;
+}
+
+/* Blue curved background */
+.hero-visual::after {
+    content: "";
+    position: absolute;
+
+    left: -5%;
+    bottom: -50px;
+
+    width: 135%;
+    height: 135px;
+    height: 15%;
+
+    background: linear-gradient(
+        110deg,
+        #087bff,
+        #0752d8,
+        #0639a9
+    );
+
+    border-top: 7px solid rgba(255, 255, 255, .95);
+
+    border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+
+    transform: rotate(-9deg);
+
+    z-index: 99;
+    pointer-events: none;
+}
+
+/* Photo stays above the wave */
+.portrait {
+    position: relative;
+    z-index: 2;
+}
+
+/* Signature stays above everything */
+/* .signature {
+    z-index: 5;
+} */
+
+/* Mobile adjustment */
+@media (max-width: 720px) {
+    .hero-visual::after {
+        height: 90px;
+        bottom: -38px;
+        border-top-width: 5px;
+    }
+}
+
+
 </style>
+
 </head>
 
 <body>
 
-<section class="hero">
+    <main>
 
-    <!-- LEFT -->
-    <div class="hero-left">
-        <p class="greeting">Hi, I am codersusheel</p>
+        <section class="hero" aria-label="Susheel Kumar Prajapati profile">
 
-        <h2 class="title-3d">
-            I'm a <span>Full Stack Developer</span>
-        </h2>
+            <!-- ================= LEFT CONTENT ================= -->
 
-        <p class="sub">
-            I am an IT student and full-stack developer who enjoys building practical
-            projects and participating in hackathons to sharpen my skills.
-        </p>
+            <div class="hero-content">
 
-        <a href="https://codersusheel.netlify.app/" class="btn">
-            <i class="fas fa-briefcase"></i> View main site
-        </a>
+                <div class="brand">
 
-        <div class="social-icons">
-            <a href="https://github.com/codersusheel/"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/codersusheel/"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/codersusheel/"><i class="fab fa-instagram"></i></a>
-            <a onclick="sharePage()"><i class="fas fa-share"></i></a>
-        </div>
-    </div>
+                    <div class="brand-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
 
-    <!-- RIGHT -->
-    <div class="hero-right">
-        <div class="card3d">
-            <div class="cube">
-                <img src="https://codersusheel.netlify.app/Assetes/IMG/codersusheel.webp" alt="codersusheel img">
+                    <div class="brand-name">
+                        Codersusheel
+                    </div>
+
+                    <div class="brand-divider"></div>
+
+                    <div class="brand-tagline">
+                        BUILD &nbsp; • &nbsp; LEARN &nbsp; • &nbsp; GROW
+                    </div>
+
+                </div>
+
+                <p class="greeting">
+                    Hello, I'm
+                </p>
+
+                <h1>
+                    Susheel Kumar
+                    <span>
+                        Prajapati
+                        <span class="verified">
+                            <i class="fas fa-circle-check"></i>
+                        </span>
+                    </span>
+                </h1>
+
+                <div class="role">
+                    <i class="fas fa-code"></i>
+                    Full Stack Software Engineer
+                </div>
+
+                <p class="description">
+                    I am an IT student and developer focused on building
+                    practical web applications, APIs and technology projects.
+                    I enjoy turning ideas into useful digital solutions
+                    through continuous learning and development.
+                </p>
+
+                <p class="founder">
+                    <i class="fas fa-crown"></i>
+                    Founder of <span>Haproven</span> Tech Community
+                </p>
+
+                <!-- ACTION BUTTONS -->
+
+                <div class="actions">
+
+                    <a href="https://codersusheel.netlify.app/"
+                       class="btn btn-primary"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fas fa-rocket"></i>
+                        Explore Portfolio
+                        <i class="fas fa-arrow-right"></i>
+
+                    </a>
+
+                    <a href="https://github.com/codersusheel"
+                       class="btn btn-outline"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fab fa-github"></i>
+                        GitHub Profile
+
+                    </a>
+
+                </div>
+
+                <!-- SOCIAL LINKS -->
+
+                <div class="social-area">
+
+                    <div class="social">
+
+                        <a href="https://github.com/codersusheel"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/codersusheel/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+
+                            <i class="fab fa-linkedin-in"></i>
+
+                        </a>
+
+                        <a href="https://www.instagram.com/codersusheel/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Instagram">
+
+                            <i class="fab fa-instagram"></i>
+
+                        </a>
+
+                        <button class="share-button"
+                                type="button"
+                                onclick="sharePage()"
+                                aria-label="Share profile">
+
+                            <i class="fas fa-share-nodes"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="social-caption">
+                        CODE • INNOVATE • INSPIRE
+                    </div>
+
+                </div>
+
             </div>
-        </div>
-    </div>
 
-</section>
+            <!-- ================= RIGHT VISUAL ================= -->
 
-<script>
-function sharePage(){
-    if(navigator.share){
-        navigator.share({
-            title:document.title,
-            url:location.href
-        });
-    }else{
-        alert("Sharing not supported");
-    }
-}
-</script>
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+
+                <div class="visual-circle"></div>
+
+                <!-- Floating Technology Icons -->
+
+                <div class="tech-icon tech-one" aria-hidden="true">
+                    <i class="fab fa-react"></i>
+                </div>
+
+                <div class="tech-icon tech-two" aria-hidden="true">
+                    <i class="fab fa-js"></i>
+                </div>
+
+                <div class="tech-icon tech-three" aria-hidden="true">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <div class="tech-icon tech-four" aria-hidden="true">
+                    <i class="fab fa-node-js"></i>
+                </div>
+
+                <!-- REAL PROFILE PHOTO -->
+
+                <div class="portrait">
+
+                    <img
+                        src="/roots/assets/img/background.png"
+                        alt="Susheel Kumar Prajapati - Codersusheel"
+                        fetchpriority="high"
+                        decoding="async">
+
+                </div>
+
+                <div class="signature">
+                    Susheel Kumar Prajapati
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= SHARE FUNCTION ================= -->
+
+    <script>
+
+        async function sharePage() {
+
+            const data = {
+                title: "Susheel Kumar Prajapati | Codersusheel",
+                text: "Full Stack Software Engineer | Founder of Haproven Tech Community.",
+                url: window.location.href
+            };
+
+            try {
+
+                if (navigator.share) {
+
+                    await navigator.share(data);
+
+                } else if (navigator.clipboard && window.isSecureContext) {
+
+                    await navigator.clipboard.writeText(data.url);
+
+                    alert("Profile link copied successfully!");
+
+                } else {
+
+                    window.prompt("Copy your profile link:", data.url);
+
+                }
+
+            } catch (error) {
+
+                if (error.name !== "AbortError") {
+                    console.error("Share error:", error);
+                }
+
+            }
+
+        }
+
+    </script>
 
 </body>
 </html>
-
